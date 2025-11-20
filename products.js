@@ -5,7 +5,7 @@ const products = [
         price: "25.00 €",
         description: "High-quality cotton T-shirt with the classic Ellside logo. Available in S, M, L, XL.",
         image: "tshirt_mockup.png",
-        stripeLink: "https://buy.stripe.com/test_placeholder1" // REPLACE THIS WITH YOUR STRIPE LINK
+        stripeLink: "https://buy.stripe.com/test_dRm5kw8Kh4aK4u128q2Ry00" // REPLACE THIS WITH YOUR STRIPE LINK
     },
     {
         id: 2,
